@@ -24,6 +24,7 @@ body{
 #app{ width:100%; max-width:460px; min-height:100dvh; display:flex; flex-direction:column; }
 header{ text-align:center; padding:calc(18px + env(safe-area-inset-top)) 16px 6px; }
 header .title{ font-size:18px; letter-spacing:.3em; color:var(--gold); }
+header .hero{ display:block; width:100%; max-width:230px; margin:12px auto 0; border-radius:18px; }
 header .sub{ font-size:11px; color:var(--sub); margin-top:4px; letter-spacing:.2em; }
 .stage{ flex:1; display:flex; flex-direction:column; align-items:center; gap:14px; padding:10px 22px; }
 #player{ display:none; width:100%; max-height:46vh; object-fit:contain; aspect-ratio:16/9; border-radius:12px; background:#000; }
@@ -77,7 +78,8 @@ input[type=range]::-webkit-slider-thumb{ -webkit-appearance:none; width:14px; he
 <div id="app">
   <header>
     <div class="title">真言の部屋</div>
-    <div class="sub">真言・お経</div>
+    <div class="sub">真言・声明・お経</div>
+    <img class="hero" src="images/top.jpg" alt="月輪の中の大日如来と金剛杵、蓮の花">
   </header>
 
   <div class="stage">
