@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
 <title>真言の部屋</title>
 <meta name="theme-color" content="#1f2433">
-<link rel="icon" type="image/png" href="icons/icon-32.png?v=18">
-<link rel="apple-touch-icon" href="icons/icon-180.png?v=18">
+<link rel="icon" type="image/png" href="icons/icon-32.png?v=20">
+<link rel="apple-touch-icon" href="icons/icon-180.png?v=20">
 <link rel="manifest" href="manifest.webmanifest">
 <style>
 :root{
@@ -134,7 +134,7 @@ const TRACKS = [
     text:"曩莫 薩縛 没駄 母地薩怛縛南 薩縛怛怛羅 僧虞素彌怛 鼻惹羅始吠 南謨素覩帝 娑婆訶\n\nのうまく さらば ぼうだ ぼじさとばなん さらばたたら そうぐそびだ びじゃらしべい のうぼ そとてい そわか\n\n【意味（参考訳）】\nすべての仏さまと菩薩さまに帰依します。\nあらゆるところに花開く、神通の力に満ちた方よ。\nあなたに礼拝いたします。\nどうか成就しますように。\n\n【やさしく言うと】\nすべての仏さま、菩薩さま。どこにでも花を咲かせるような不思議な力をもつ方々に、手を合わせます。" },
   { file:"audio/17-jishorei-godaigan.m4a", num:"⑧", name:"【金剛界唱礼】", desc:"14分33秒" },
   { file:"audio/18-butsusan.m4a", num:"⑨", name:"【後讃】佛讃", desc:"2分2秒" },
-  { file:"audio/21-shichi-akahoshi.m4a", num:"⑩", name:"四智梵語（アカホシ＋ホウキ）", desc:"" },
+  { file:"audio/21-shichi-akahoshi.m4a", num:"⑩", name:"四智梵語（アカホシ＋ホウキ）", hero:"images/monju.webp", desc:"" },
 ];
 
 /* 音源はアプリに入れず、端末のIndexedDBにだけ置く */
@@ -200,6 +200,8 @@ function updateTrackInfo(){
   trackNameEl.textContent=t.name; trackDescEl.textContent=t.desc;
   $("trackText").textContent=t.text||"";
   $("hero").hidden=!!t.video;
+  $("hero").src=t.hero||"images/top.jpg";
+  $("hero").alt=t.hero?"獅子に乗る菩薩の絵":"月輪の中の大日如来と金剛杵、蓮の花";
   $("trackImg").hidden=!t.img; if(t.img) $("trackImg").src=t.img;
   player.style.display=t.video?"block":"none";
   ringEl.style.display="none";
