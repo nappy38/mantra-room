@@ -1,4 +1,4 @@
-const CACHE_NAME = "mantra-room-v27";
+const CACHE_NAME = "mantra-room-v28";
 const APP_SHELL = ["./", "index.html", "manifest.webmanifest", "images/top.jpg", "images/monju.webp", "images/ebisu.webp"];
 
 self.addEventListener("install", (e) => {
