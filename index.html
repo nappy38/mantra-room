@@ -127,14 +127,14 @@ const TRACKS = [
   { file:"audio/11-movie.mp4",        num:"①", video:true,  name:"真言All",   desc:"動画／3分59秒" },
   { file:"audio/12b2-fudo-x15.mp4", num:"②", video:true, name:"不動明王", desc:"のうまく さんまんだ ばざらだん せんだん まかろしゃだ そわたや うんたらた かんまん／動画／42秒" },
   { file:"audio/12c-aizen.mp4", num:"③", video:true, name:"愛染明王", desc:"おん まからぎゃ ばぞろうしゅにしゃ ばざらさとば じゃく うん ばん こく／動画／1分11秒" },
-  { file:"audio/12-audio2.mp3",       num:"④", name:"えびす様", desc:"オン・インダラヤ・ソワカ／30秒" },
+  { file:"audio/12-audio2.mp3",       num:"④", name:"えびす様", hero:"images/ebisu.webp", heroAlt:"釣竿と鯛を持つえびす様の像", desc:"オン・インダラヤ・ソワカ／30秒" },
   { file:"audio/16-shichi-bongo-kanzen.m4a", num:"⑤", name:"【前讃】四智梵語", desc:"2分58秒" },
   { file:"audio/20-shinryaku-bongo.m4a", num:"⑥", name:"【前讃】心略梵語", desc:"3分6秒" },
   { file:"audio/19-fudo-bongo.m4a", num:"⑦", name:"【前讃】不動梵語", desc:"2分1秒",
     text:"曩莫 薩縛 没駄 母地薩怛縛南 薩縛怛怛羅 僧虞素彌怛 鼻惹羅始吠 南謨素覩帝 娑婆訶\n\nのうまく さらば ぼうだ ぼじさとばなん さらばたたら そうぐそびだ びじゃらしべい のうぼ そとてい そわか\n\n【意味（参考訳）】\nすべての仏さまと菩薩さまに帰依します。\nあらゆるところに花開く、神通の力に満ちた方よ。\nあなたに礼拝いたします。\nどうか成就しますように。\n\n【やさしく言うと】\nすべての仏さま、菩薩さま。どこにでも花を咲かせるような不思議な力をもつ方々に、手を合わせます。" },
   { file:"audio/17-jishorei-godaigan.m4a", num:"⑧", name:"【金剛界唱礼】", desc:"14分33秒" },
   { file:"audio/18-butsusan.m4a", num:"⑨", name:"【後讃】佛讃", desc:"2分2秒" },
-  { file:"audio/21-shichi-akahoshi.m4a", num:"⑩", name:"四智梵語（アカホシ＋ホウキ）", hero:"images/monju.webp", desc:"" },
+  { file:"audio/21-shichi-akahoshi.m4a", num:"⑩", name:"四智梵語（アカホシ＋ホウキ）", hero:"images/monju.webp", heroAlt:"獅子に乗る菩薩の絵", desc:"" },
 ];
 
 /* 音源はアプリに入れず、端末のIndexedDBにだけ置く */
@@ -201,7 +201,7 @@ function updateTrackInfo(){
   $("trackText").textContent=t.text||"";
   $("hero").hidden=!!t.video;
   $("hero").src=t.hero||"images/top.jpg";
-  $("hero").alt=t.hero?"獅子に乗る菩薩の絵":"月輪の中の大日如来と金剛杵、蓮の花";
+  $("hero").alt=t.hero?t.heroAlt:"月輪の中の大日如来と金剛杵、蓮の花";
   $("trackImg").hidden=!t.img; if(t.img) $("trackImg").src=t.img;
   player.style.display=t.video?"block":"none";
   ringEl.style.display="none";

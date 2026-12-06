@@ -1,5 +1,5 @@
-const CACHE_NAME = "mantra-room-v20";
-const APP_SHELL = ["./", "index.html", "manifest.webmanifest", "images/top.jpg", "images/monju.webp"];
+const CACHE_NAME = "mantra-room-v22";
+const APP_SHELL = ["./", "index.html", "manifest.webmanifest", "images/top.jpg", "images/monju.webp", "images/ebisu.webp"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE_NAME).then((c) => c.addAll(APP_SHELL.map((u) => new Request(u, { cache: "reload" })))));
